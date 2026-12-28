@@ -1,6 +1,6 @@
 import json
 import requests
-from flask import Flask, request,Response
+from flask import Flask, request,Response,jsonify
 
 app = Flask(__name__)
 
@@ -21,6 +21,16 @@ HOP_BY_HOP= {
 def rewrite_urls(text: str) -> str:
     public_base = f"http://{request.host}"
     return text.replace("https://storeapi.kobo.com",public_base)
+
+
+
+#route for syncing to library
+@app.route("/storeapi.kobo.com/v1/library/sync")
+def test_reply():
+    with open("serverlibresp.json") as jf:
+        data = json.load(jf)
+    return jsonify(data)
+
 
 @app.route("/",defaults={"path":"",},methods=["GET", "POST", "PUT", "PATCH", "DELETE"])
 @app.route("/<path:path>", methods=["GET", "POST", "PUT", "PATCH", "DELETE"])
@@ -71,6 +81,8 @@ def proxy(path: str):
 
     return Response(body, status=upstream_resp.status_code, headers=resp_headers)
 
+
+
 '''
 @app.route("/echo",methods=['GET','POST'])
 def echo():
@@ -85,3 +97,10 @@ def echo():
 '''
 if __name__ == "__main__":
     app.run(host="0.0.0.0",port=80,debug=False)
+
+
+
+'''
+TODO: start by figuring out a basic response template for the library sync request from kobo. Then
+set it to respond to the kobo sync request url GET
+'''
