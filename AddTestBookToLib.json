@@ -8,17 +8,17 @@
         "IsRemoved": false,
         "Status": "Active",
         "Accessibility": "Full",
-        "CrossRevisionId": "cross-id-1",
-        "RevisionId": "rev-id-1",
+        "CrossRevisionId": "a8d549a3-9ff1-3ba4-82ec-ded187d0f488",
+        "RevisionId": "d903ec8c-5b56-4019-91a3-9f5e830968f1",
         "IsHiddenFromArchive": false,
-        "Id": "id-1",
+        "Id": "56ac77be-5bda-42ff-81cc-de385a20a01f",
         "Created": "2026-12-28T22:23:10.0000000Z",
         "LastModified": "2026-12-28T22:23:10.0000000Z",
         "IsLocked": false,
         "OriginCategory": "Free"
       },
       "ReadingState": {
-        "EntitlementId": "id-1",
+        "EntitlementId": "56ac77be-5bda-42ff-81cc-de385a20a01f",
         "Created": "2026-12-28T22:23:10.0000000Z",
         "LastModified": "2026-12-28T22:23:10.0000000Z",
         "StatusInfo": {
@@ -35,8 +35,8 @@
         "PriorityTimestamp": "2026-12-28T22:23:10.0000000Z"
       },
       "BookMetadata": {
-        "CrossRevisionId": "cross-id-1",
-        "RevisionId": "rev-id-1",
+        "CrossRevisionId": "a8d549a3-9ff1-3ba4-82ec-ded187d0f488",
+        "RevisionId": "d903ec8c-5b56-4019-91a3-9f5e830968f1",
         "Publisher": {
           "Name": "CDED",
           "Imprint": ""
@@ -60,7 +60,7 @@
         "IsPreOrder": false,
         "ContributorRoles": [
           {
-            "Name": "Arthur Conan Doyle"
+            "Name": "Aaron"
           }
         ],
         "IsInternetArchive": false,
@@ -75,9 +75,9 @@
           "HazardWarningTypes": [],
           "IsAccessible": false
         },
-        "EntitlementId": "id-1",
+        "EntitlementId": "56ac77be-5bda-42ff-81cc-de385a20a01f",
         "Title": "Test Book 1",
-        "Description": "<p>This is a test book with a test book description",
+        "Description": "<p>This is a test book used for testing",
         "Categories": [
           "00000000-0000-0000-0000-000000000001",
           "180861c2-21ea-4793-952b-ecd39613adfe",
