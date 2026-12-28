@@ -51,6 +51,23 @@ def test_reply():
 @app.route("/",defaults={"path":"",},methods=["GET", "POST", "PUT", "PATCH", "DELETE"])
 @app.route("/<path:path>", methods=["GET", "POST", "PUT", "PATCH", "DELETE"])
 def proxy(path: str):
+    #This aknowledges any kobo deletion request. 
+    #IMPORTANT: ONLY USE THIS WHEN REMOVING A BROKEN ENTRY FROM KOBO
+    '''
+    if request.method == "DELETE" and path.startswith("v1/library/"):
+        print("=== LOCAL DELETE ACK -> KOBO ===")
+        print("Path:", "/" + path)
+        return Response(
+            json.dumps({"RequestResult": "Success"}).encode("utf-8"),
+            status=200,
+            headers={
+                "Content-Type": "application/json; charset=utf-8",
+                "x-kobo-apitoken": "e30=",
+            },
+        )
+    '''
+
+
     upstream_url = f"{UPSTREAM_BASE}/{path}"
     if request.query_string:
         upstream_url += f"?{request.query_string.decode('utf-8', errors='replace')}"
