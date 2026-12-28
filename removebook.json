@@ -1,0 +1,22 @@
+[
+  {
+    "RemovedEntitlement": {
+      "BookEntitlement": {
+        "ActivePeriod": {
+          "From": "2026-12-28T22:23:10.0000000Z"
+        },
+        "IsRemoved": true,
+        "Status": "Active",
+        "Accessibility": "Full",
+        "CrossRevisionId": "cross-id-1",
+        "RevisionId": "rev-id-1",
+        "IsHiddenFromArchive": false,
+        "Id": "id-1",
+        "Created": "2026-12-28T22:23:10.0000000Z",
+        "LastModified": "2026-12-28T23:30:00.0000000Z",
+        "IsLocked": false,
+        "OriginCategory": "Free"
+      }
+    }
+  }
+]

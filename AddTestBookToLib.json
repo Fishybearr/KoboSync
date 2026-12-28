@@ -47,7 +47,7 @@
         "Genre": "db4f1101-3325-4d24-a1e5-6a7367b492a8",
         "Slug": "the-complete-sherlock-holmes-31",
         "CoverImageId": "e79ef4ce-a517-4fc2-bbd4-4ee6c600129c",
-        "CoverImageUrl": "http://10.0.0.236/static/test_cover.jpg",
+        "CoverImageUrl": "//10.0.0.236/static/test_cover.jpg",
         "ApplicableSubscriptions": [
           "be9e9ac0-5823-4047-8281-069986c626b9",
           "416bfce4-e4ae-4730-8314-5857dece58a6"
@@ -112,7 +112,7 @@
           }
         ],
         "Contributors": [
-          "Arthur Conan Doyle"
+          "Aaron"
         ],
         "Series": {},
         "CurrentDisplayPrice": {
