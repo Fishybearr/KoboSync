@@ -8,17 +8,17 @@
         "IsRemoved": false,
         "Status": "Active",
         "Accessibility": "Full",
-        "CrossRevisionId": "a8d549a3-9ff1-3ba4-82ec-ded187d0f488",
-        "RevisionId": "d903ec8c-5b56-4019-91a3-9f5e830968f1",
+        "CrossRevisionId": "cross-id-1",
+        "RevisionId": "rev-id-1",
         "IsHiddenFromArchive": false,
-        "Id": "56ac77be-5bda-42ff-81cc-de385a20a01f",
+        "Id": "id-1",
         "Created": "2026-12-28T22:23:10.0000000Z",
         "LastModified": "2026-12-28T22:23:10.0000000Z",
         "IsLocked": false,
         "OriginCategory": "Free"
       },
       "ReadingState": {
-        "EntitlementId": "56ac77be-5bda-42ff-81cc-de385a20a01f",
+        "EntitlementId": "id-1",
         "Created": "2026-12-28T22:23:10.0000000Z",
         "LastModified": "2026-12-28T22:23:10.0000000Z",
         "StatusInfo": {
@@ -35,8 +35,8 @@
         "PriorityTimestamp": "2026-12-28T22:23:10.0000000Z"
       },
       "BookMetadata": {
-        "CrossRevisionId": "a8d549a3-9ff1-3ba4-82ec-ded187d0f488",
-        "RevisionId": "d903ec8c-5b56-4019-91a3-9f5e830968f1",
+        "CrossRevisionId": "cross-id-1",
+        "RevisionId": "rev-id-1",
         "Publisher": {
           "Name": "CDED",
           "Imprint": ""
@@ -75,9 +75,9 @@
           "HazardWarningTypes": [],
           "IsAccessible": false
         },
-        "EntitlementId": "56ac77be-5bda-42ff-81cc-de385a20a01f",
-        "Title": "The Complete Sherlock Holmes",
-        "Description": "<p>Sherlock Holmes is a fictional detective of the late 19th and early 20th centuries, who first appeared in publication in 1887. He is the creation of Scottish born author and physician Sir Arthur Conan Doyle. A brilliant London-based detective, Holmes is famous for his intellectual prowess, and is renowned for his skillful use of deductive reasoning (somewhat mistakenly - see inductive reasoning) and astute observation to solve difficult cases. He is arguably the most famous fictional detec...",
+        "EntitlementId": "id-1",
+        "Title": "Test Book 1",
+        "Description": "<p>This is a test book with a test book description",
         "Categories": [
           "00000000-0000-0000-0000-000000000001",
           "180861c2-21ea-4793-952b-ecd39613adfe",
