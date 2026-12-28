@@ -23,13 +23,30 @@ def rewrite_urls(text: str) -> str:
     return text.replace("https://storeapi.kobo.com",public_base)
 
 
-
+#TODO: need to send correct headers and 200 status code
 #route for syncing to library
-@app.route("/storeapi.kobo.com/v1/library/sync")
+@app.route("/v1/library/sync",methods=["GET"])
 def test_reply():
     with open("serverlibresp.json") as jf:
         data = json.load(jf)
-    return jsonify(data)
+
+    incoming_token = request.headers.get("X-Kobo-Synctoken")
+    payload = json.dumps(data).encode("utf-8")
+
+    headers = {
+        "Content-Type": "application/json; charset=utf8",
+        "Cache-Control": "private, max-age=0, no-cache",
+        "x-kobo-apitoken": "e30=",
+        "x-kobo-synctoken": incoming_token,
+        "x-kobo-sync-mode": "delta",
+        "x-kobo-recent-reads": "0",
+    }
+
+    print("=== MOCK SYNC -> KOBO ===")
+    print("Returned items:",len(data))
+    print("x-kobo-synctoken:",incoming_token)
+    
+    return Response(payload,status=200,headers=headers)
 
 
 @app.route("/",defaults={"path":"",},methods=["GET", "POST", "PUT", "PATCH", "DELETE"])
