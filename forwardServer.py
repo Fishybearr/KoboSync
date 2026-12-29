@@ -48,6 +48,32 @@ def test_reply():
     return Response(payload,status=200,headers=headers)
 
 
+#TEST ROUTE FOR FETCHING METADATA OF TEST BOOK
+@app.route("/v1/library/cf47be19-efc2-42a4-8e4b-6489319797a6/metadata",methods=["GET"])
+def test_reply():
+    with open("testbookmetadata.json") as jf:
+        data = json.load(jf)
+
+    incoming_token = request.headers.get("X-Kobo-Synctoken")
+    payload = json.dumps(data).encode("utf-8")
+
+    headers = {
+        "Content-Type": "application/json; charset=utf8",
+        "Cache-Control": "private, max-age=0, no-cache",
+        "x-kobo-apitoken": "e30=",
+        "x-kobo-synctoken": incoming_token,
+        "x-kobo-sync-mode": "delta",
+        "x-kobo-recent-reads": "0",
+    }
+
+    print("=== MOCK SYNC -> KOBO ===")
+    print("Returned items:",len(data))
+    print("x-kobo-synctoken:",incoming_token)
+    
+    return Response(payload,status=200,headers=headers)
+
+
+
 @app.route("/",defaults={"path":"",},methods=["GET", "POST", "PUT", "PATCH", "DELETE"])
 @app.route("/<path:path>", methods=["GET", "POST", "PUT", "PATCH", "DELETE"])
 def proxy(path: str):

@@ -1,0 +1,72 @@
+[
+  {
+    "CrossRevisionId": "f37ad6fa-f250-4b1a-8a2c-6a1253d5424f",
+    "RevisionId": "3aa75a8d-a4d0-4177-aff4-568301f10766",
+    "Publisher": {
+      "Name": "Aaron Publisher",
+      "Imprint": "Aaron Publisher"
+    },
+    "PublicationDate": "2010-12-08T05:00:00.0000000Z",
+    "Language": "en",
+    "Isbn": "4160000000001",
+    "Genre": "180861c2-21ea-4793-952b-ecd39613adfe",
+    "Slug": "a-christmas-carol-40",
+    "CoverImageId": "56be0ebb-6b59-4190-9644-68617f79b2e8",
+    "CoverImageUrl": "//cdn.kobo.com/book-images/56be0ebb-6b59-4190-9644-68617f79b2e8/0/0/False/a-christmas-carol-40.jpg",
+    "IsSocialEnabled": true,
+    "WorkId": "432868b6-4522-4db5-b6c9-7a4431ae39d7",
+    "ExternalIds": [],
+    "IsPreOrder": false,
+    "ContributorRoles": [
+      {
+        "Name": "Aaron"
+      }
+    ],
+    "IsInternetArchive": false,
+    "IsAnnotationExportEnabled": false,
+    "IsAISummaryEnabled": false,
+    "AccessibilityDetails": {
+      "IsFixedLayout": false,
+      "IsTextToSpeechAllowed": false,
+      "PrimaryContentType": "",
+      "ContentTypes": [],
+      "EPubAccessibilities": [],
+      "HazardWarningTypes": [],
+      "IsAccessible": false
+    },
+    "EntitlementId": "cf47be19-efc2-42a4-8e4b-6489319797a6",
+    "Title": "A Christmas Carol",
+    "Description": "<p>The Description of the book is here",
+    "Categories": [
+      "00000000-0000-0000-0000-000000000001",
+      "180861c2-21ea-4793-952b-ecd39613adfe",
+      "4f51fbee-b709-41fe-8c3d-91b8ab6edead",
+      "9442b462-2ca1-4f29-85e7-72f6776a6a97",
+      "87ddc38f-1048-45b4-9cc4-c66dd657d61d",
+      "5a3c9253-f685-4b66-8c77-d66b3c56c588"
+    ],
+    "DownloadUrls": [
+      {
+        "DrmType": "None",
+        "Format": "KEPUB",
+        "Url": "https://weatherbuddy.org/martian.epub",
+        "Platform": "Android",
+        "Size": 594904
+      }
+    ],
+    "Contributors": [
+      "Aaron"
+    ],
+    "Series": {},
+    "CurrentDisplayPrice": {
+      "TotalAmount": 0,
+      "CurrencyCode": "USD"
+    },
+    "CurrentLoveDisplayPrice": {
+      "TotalAmount": 0
+    },
+    "IsEligibleForKoboLove": false,
+    "PhoneticPronunciations": {},
+    "RelatedGroupId": "5da59c6d-1455-7455-0000-000000000000"
+  }
+]
