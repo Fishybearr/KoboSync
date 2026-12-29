@@ -8,17 +8,17 @@
         "IsRemoved": false,
         "Status": "Active",
         "Accessibility": "Full",
-        "CrossRevisionId": "a8d549a3-9ff1-3ba4-82ec-ded187d0f488",
-        "RevisionId": "d903ec8c-5b56-4019-91a3-9f5e830968f1",
+        "CrossRevisionId": "cross-id-1",
+        "RevisionId": "rev-id-1",
         "IsHiddenFromArchive": false,
-        "Id": "56ac77be-5bda-42ff-81cc-de385a20a01f",
+        "Id": "id-1",
         "Created": "2026-12-28T22:23:10.0000000Z",
         "LastModified": "2026-12-28T22:23:10.0000000Z",
         "IsLocked": false,
         "OriginCategory": "Free"
       },
       "ReadingState": {
-        "EntitlementId": "56ac77be-5bda-42ff-81cc-de385a20a01f",
+        "EntitlementId": "id-1",
         "Created": "2026-12-28T22:23:10.0000000Z",
         "LastModified": "2026-12-28T22:23:10.0000000Z",
         "StatusInfo": {
@@ -35,8 +35,8 @@
         "PriorityTimestamp": "2026-12-28T22:23:10.0000000Z"
       },
       "BookMetadata": {
-        "CrossRevisionId": "a8d549a3-9ff1-3ba4-82ec-ded187d0f488",
-        "RevisionId": "d903ec8c-5b56-4019-91a3-9f5e830968f1",
+        "CrossRevisionId": "cross-id-1",
+        "RevisionId": "rev-id-1",
         "Publisher": {
           "Name": "CDED",
           "Imprint": ""
@@ -75,7 +75,7 @@
           "HazardWarningTypes": [],
           "IsAccessible": false
         },
-        "EntitlementId": "56ac77be-5bda-42ff-81cc-de385a20a01f",
+        "EntitlementId": "id-1",
         "Title": "Test Book 1",
         "Description": "<p>This is a test book used for testing",
         "Categories": [
@@ -90,11 +90,11 @@
         ],
         "DownloadUrls": [
           {
-            "DrmType": "KDRM",
-            "Format": "KEPUB",
-            "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiQ2xpZW50QVBJRG93bmxvYWRUb2tlbiJ9.Iae1qP3FQfruwKqG-ZJREQ.47lvlgtCi9LZMUpiQkSyuviWX8x10EuWam3QwwJ9ExsHHFCmaVamUVgshdqWzuFNv0nUz3UpnK4temWEm1dgDR_B2JLiE0xABjZPhw8PO3om7PoQlCwe9LWlmxPhpDfs-J0XyCqL_5EBesfR--GOKltVnAgK0DVOYKbGFhAX4bD9FfpgCmNhf60pQ8N10-vkecMthYREnZYboP7f_NIzD7GFHb0ahOXfZylJskkuJgMPhjuWY-jvyzsBTBermfMQcqa7wAbSSw-9iAk5-W8qh11cEelxka_f6CY14P0Iy_mOQMU-yucydUADNAtSOoAmV8SzqE-ktZOmv9RJdtR0Zlu7aDO0CBOQIzzIEJLNUqKqcQ4GZsNEMYUWkG0kW37Wpw1CZS6CbwEl5kOfTcoXrdWJy_kdSQrZy9HIQ6SpRZYjFgi60BcQ2Kn7MaJT-ZPuD6zRTiTsDMcEhxI7k9uByfDPMnHnUslaPxLwY2qDujRgf2ZHRUY3lVbEIQuVXIa5LIBBemKfoa_P_AVFov3WQKxogSxxDb3-mBrXCQnzmyvVZ_1WEoSq6xQThwRVDSmJRdz6a4QxKLv2n570NlWX_mviz6bpUM7tmHp1FsGvSpDJa5GFDhmomMRgsS5wOwlBbh8Zpo0YIQcnwjQXcTKGQjSQME68Sw8HdL1p5D1tAufkaV9tMT19cvj5JZoPghmZlbS7ts2ryn4rwvfOOTk9a6y0o1KF_5dmFJ_BhUGIp14DJw0tK6ok1l4MuoBIoeBlXBdkoFy__iBOIMCTca7M9lLrmlxJ6hvWVYvKxsxNFSEjFy9bCw-HRNLdnfwc3gp5",
+            "DrmType": "None",
+            "Format": "EPUB",
+            "Url": "http://10.0.0.236/static/martian.epub",
             "Platform": "Android",
-            "Size": 5287466
+            "Size": 581000
           },
           {
             "DrmType": "None",

@@ -26,7 +26,7 @@ def rewrite_urls(text: str) -> str:
 #Currently sends back a captured sample response from kobo server for adding a book to the library
 @app.route("/v1/library/sync",methods=["GET"])
 def test_reply():
-    with open("removebook.json") as jf:
+    with open("AddTestBookToLib.json") as jf:
         data = json.load(jf)
 
     incoming_token = request.headers.get("X-Kobo-Synctoken")
