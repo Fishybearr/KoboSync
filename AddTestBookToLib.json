@@ -77,7 +77,7 @@
         },
         "EntitlementId": "id-1",
         "Title": "Test Book 1",
-        "Description": "<p>This is a test book used for testing",
+        "Description": "<p>This is a test book used for testing</p>",
         "Categories": [
           "00000000-0000-0000-0000-000000000001",
           "180861c2-21ea-4793-952b-ecd39613adfe",
@@ -95,20 +95,6 @@
             "Url": "http://10.0.0.236/static/martian.epub",
             "Platform": "Android",
             "Size": 581000
-          },
-          {
-            "DrmType": "None",
-            "Format": "EPUB_TABLEOFCONTENTS",
-            "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiQ2xpZW50QVBJRG93bmxvYWRUb2tlbiJ9.4YNgCJIkz4pI12LvlsLpAw.zKp-nSD3xDgfYfAePvv8X_c8KT0Ju7pUSzoytsR0Okl8gYEm-ek4c6Vo1OQcLjG1GPqSNAcB6xKDFOcKoOxOjb45LP3qcUcYhy0QxswhRj5SSPUxjD2xvCOMQp7nGYLGDBfLyIS5bCxFfEF4ehu-3t3kVwmygkbXMtNd5ohcIInWCdk14Vp4Gs1kyvtZpR2ZsPsdZWZWoYOIGdJdI2WpwZ5ykewOXc59J7O_YvOL7Dmxzm793OijkS3owkijB6LviTnM3Muh3gVP89Nr0rTyD0ZYJNCQf69armL3Gd-tY_yknFgaVfxBwRd3PE8UV_NI-v2CHUEaZs9NpKYWGKGG8Eb8iKzxC3JmKxONs2gtrk3KnExQgqG-TP_yQdWGThllPYCLfcjszf8IyJZkwI09CPU1SxdokUSuit5B8TGYwnwMld1tyFXZkHh067hy0W7xZRVxjmx8T4JZs_Bbn8pvD1SEwPhSGwo4e65ojKfOX83J9JpKsJlR75OhSBSJppQCzlxMFZnWqCCWeJE-OO0kom9m0gF4qyUsR0dwWfi6U98_PlwZ5wCZRPgO6fPu92gG-6IUUo_Mq9gckiKtkpQ8MX-ZBe6bBgrY1xY0CHTf8HYk5qoGCyq7ed0SMCk6a0DS0doUQjw7UXc2LEJMesEFFAjKa8e0zVDMCoTCV9R0UbcddaDD3jEaKaIIl9mdyuH83wqjrFgvEJcud0fOs_JOhJhYG85_WwXl6_HSje9veXNUpPl67MWLTd-jacuB95UeEf2WQDzGsJwkZpIp-g3kE9ByhETGBc-Mn0ECK6w1zk_y6gmqk0x4dhqT2pgw2kuC",
-            "Platform": "Generic",
-            "Size": 5054
-          },
-          {
-            "DrmType": "None",
-            "Format": "EPUB_SAMPLE",
-            "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiUHJldmlld0Rvd25sb2FkVG9rZW4ifQ.8OZ5Z4AWRY_7isdVIzxDUg.0J1nTdBoj-eZGOXXvKRKKK8Ks7QDOXMQrGps1ZbowHqMUPFM8idupDxP07H746at2V9SIyR_NeRcoIsBQRBHAF3pDbYjTDpZvz6WB3AuDCJr3nSSspdZexsiMSTd-DLpHHuoAAUHbvr34jSbQehDQ4oyZzJmA41hr4OIT4AUp9KaHEiP8ljxETRnH27evQaXcOqQUNkZBR_Jiur-CY0JxKkacWYZWqqFtKKDZswt_HN9F4XMsaxLSqAWmQssl4YwZLTpabWGuL0UeS1XTzUbAQ5mVnMs_YbJyRE3cyFv3N9F4nFiT0r5DZkR4Eu7cmrXoB4P0Zsyu4PKtBNh3ofSYW2V7iwFKPrU18SghtlqIygTMNOtoZ6OpogS0dYfmrQUHVfEae7SJ7yTaa-9CdDOugp_nes_UEkXbk7wNLxhnPuFficoHAM9WnP79bYMlA9R4IEGqVHnN2UDiz29k77OpRALEz1nc739yfDqVIDw00niOIrUoMZZSthA25p6_8McPSghv3HbSphdFjkd9mlv3PDLNUHtoroH9Z0kmJZEkF3QhA9zIpxhlitIql0zJZDUWQrnMwxrR2Uv8D9DkvbyXxw0hc-zdxYVqfc8yuhD8QxBHy-GDRNT6W__8Z6Dm3W37cx80wSFo1mMrPItFjKdXaa0R7GxQfyBc_sAGsDr2R1hhfN9Vwdr537HUZqspZigjDsZhrMczgc5HDHRO0nSZeR00duoMtvx9Ykhplaoh2OnrE6cGIKtACEcKpmeLPw0IcG5I4o7Nmb4TQPtx83JIg",
-            "Platform": "Android",
-            "Size": 269878
           }
         ],
         "Contributors": [
