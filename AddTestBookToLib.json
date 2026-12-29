@@ -8,17 +8,17 @@
         "IsRemoved": false,
         "Status": "Active",
         "Accessibility": "Full",
-        "CrossRevisionId": "cross-id-1",
-        "RevisionId": "rev-id-1",
+        "CrossRevisionId": "f37ad6fa-f250-4b1a-8a2c-6a1253d5424f",
+        "RevisionId": "3aa75a8d-a4d0-4177-aff4-568301f10766",
         "IsHiddenFromArchive": false,
-        "Id": "id-1",
+        "Id": "cf47be19-efc2-42a4-8e4b-6489319797a6",
         "Created": "2026-12-28T22:23:10.0000000Z",
         "LastModified": "2026-12-28T22:23:10.0000000Z",
         "IsLocked": false,
         "OriginCategory": "Free"
       },
       "ReadingState": {
-        "EntitlementId": "id-1",
+        "EntitlementId": "cf47be19-efc2-42a4-8e4b-6489319797a6",
         "Created": "2026-12-28T22:23:10.0000000Z",
         "LastModified": "2026-12-28T22:23:10.0000000Z",
         "StatusInfo": {
@@ -35,8 +35,8 @@
         "PriorityTimestamp": "2026-12-28T22:23:10.0000000Z"
       },
       "BookMetadata": {
-        "CrossRevisionId": "cross-id-1",
-        "RevisionId": "rev-id-1",
+        "CrossRevisionId": "f37ad6fa-f250-4b1a-8a2c-6a1253d5424f",
+        "RevisionId": "3aa75a8d-a4d0-4177-aff4-568301f10766",
         "Publisher": {
           "Name": "CDED",
           "Imprint": ""
@@ -75,7 +75,7 @@
           "HazardWarningTypes": [],
           "IsAccessible": false
         },
-        "EntitlementId": "id-1",
+        "EntitlementId": "cf47be19-efc2-42a4-8e4b-6489319797a6",
         "Title": "Test Book 1",
         "Description": "<p>This is a test book used for testing</p>",
         "Categories": [
@@ -94,7 +94,7 @@
             "Format": "EPUB",
             "Url": "http://10.0.0.236/static/martian.epub",
             "Platform": "Android",
-            "Size": 581000
+            "Size": 594904
           }
         ],
         "Contributors": [
