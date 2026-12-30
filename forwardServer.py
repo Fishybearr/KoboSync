@@ -50,7 +50,7 @@ def test_reply():
 
 #TEST ROUTE FOR FETCHING METADATA OF TEST BOOK
 @app.route("/v1/library/cf47be19-efc2-42a4-8e4b-6489319797a6/metadata",methods=["GET"])
-def test_reply():
+def test_metadata_reply():
     with open("testbookmetadata.json") as jf:
         data = json.load(jf)
 
