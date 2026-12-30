@@ -1,0 +1,112 @@
+=== KOBO -> PROXY ===
+Method: GET
+URL: https://storeapi.kobo.com/v1/initialization
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer 1OJ1xLsUQANo67fbiUdhhR2fxCV6d4tX8iyhm0aQ6ZR>
+Body: b''
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:17 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', '>
+Body: b'{"Resources":{"user_tasteprofile_genre":"http://10.0.0.236/v2/user/tasteprofile/genre","user_tasteprofile_complete":"http://10.>
+=== KOBO -> PROXY ===
+Method: GET
+URL: https://storeapi.kobo.com/v1/user/profile
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjA4NkI4NjkzNUQ>
+Body: b''
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:17 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', '>
+Body: b'{"IsOneStore":true,"IsChildAccount":false,"CountryCode":"US","Geo":"US","StoreFront":"US","PlatformId":"00000000-0000-0000-0000>
+=== KOBO -> PROXY ===
+Method: GET
+URL: https://storeapi.kobo.com/v1/user/loyalty/benefits
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjA4NkI4NjkzNUQ>
+Body: b''
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:18 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', '>
+Body: b'{"Benefits":{"KoboLoveBasic":{"MembershipLevel":"KoboLoveBasic","PointEarnRate":100,"CurrencySpendRate":10.00,"CurrencyType":"U>
+=== KOBO -> PROXY ===
+Method: GET
+URL: https://storeapi.kobo.com/v1/products/books/subscriptions
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjA4NkI4NjkzNUQ>
+Body: b''
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:18 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'k>
+Body: b'[{"CrossRevisionId":"be9e9ac0-5823-4047-8281-069986c626b9","Name":"Kobo Plus Read","Tiers":[{"Id":"c4d713b7-eaeb-4d02-8ae9-60c8>
+=== KOBO -> PROXY ===
+Method: GET
+URL: https://storeapi.kobo.com/v1/deals
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjA4NkI4NjkzNUQ>
+Body: b''
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:18 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', '>
+Body: b'{"Deals":[{"Id":"77c91545-d80f-46be-86d9-357079015fb2","Name":"EPD-KoboPlus-ReadOnly-NeverSubscribed","Url":"https://www.kobo.c>
+=== KOBO -> PROXY ===
+Method: GET
+URL: https://storeapi.kobo.com/v1/assets?DiffRequests=[%7BKey:EPD-KoboPlus-ReadOnly-NeverSubscribed,ETag:W/djJ8UlZCRUxVdHZZbTlRYkhWekxW>
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjA4NkI4NjkzNUQ>
+Body: b''
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:18 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'k>
+Body: b'{"AssetGroups":[{"Key":"EPD-KoboPlus-ReadOnly-NeverSubscribed","ETag":"W/djJ8UlZCRUxVdHZZbTlRYkhWekxWSmxZV1JQYm14NUxVNWxkbVZ5VT>
+=== KOBO -> PROXY ===
+Method: POST
+URL: https://storeapi.kobo.com/v1/analytics/gettests
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjA4NkI4NjkzNUQ>
+Body: b'{"AffiliateName": "Kobo","ApplicationVersion": "4.46.23852","PlatformId": "00000000-0000-0000-0000-000000000391","SerialNumber">
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:18 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'k>
+Body: b'{"Result":"Success","TestKey":"ab5e3cb8-3bcb-4cb2-9f49-135bc0d17acd","Tests":{}}'
+=== MOCK SYNC -> KOBO ===
+Returned items: 1
+x-kobo-synctoken: eyJ0eXAiOjEsInZlciI6bnVsbCwicHR5cCI6IlN5bmNUb2tlbiJ9.eyJJbnRlcm5hbFN5bmNUb2tlbiI6ImV5SjBlWEFpT2pFc0luWmxjaUk2SW5ZeUlp>
+=== KOBO -> PROXY ===
+Method: GET
+URL: https://storeapi.kobo.com/v1/user/wishlist?PageSize=100&PageIndex=0
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjA4NkI4NjkzNUQ>
+Body: b''
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:19 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'k>
+Body: b'{"TotalCountByProductType":{},"Items":[],"ItemCount":0,"TotalPageCount":0,"TotalItemCount":0,"CurrentPageIndex":0,"ItemsPerPage>
+=== KOBO -> PROXY ===
+Method: GET
+URL: https://storeapi.kobo.com/v1/user/recommendations?page_index=0&page_size=50&Filters=%7B%7D
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjA4NkI4NjkzNUQ>
+Body: b''
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:20 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', '>
+Body: b'{"Items":[{"Book":{"Recommendation":{"Reasons":[]},"Contributors":"Aimee Easterling","WorkId":"588ef5f2-251a-3503-916f-bf8d952c>
+=== KOBO -> PROXY ===
+Method: POST
+URL: https://storeapi.kobo.com/v1/analytics/event
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjA4NkI4NjkzNUQ>
+Body: b'{"AffiliateName": "Kobo","ApplicationVersion": "4.46.23852","Events": [{"Attributes": {"Origin": "SyncMenu","Screen": "My Books>
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:21 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'k>
+Body: b'{"Result":"Success","AcceptedEvents":["ad1f480b-6e6d-4083-89a3-a67571bcda55","193fac12-b2a0-40ed-a013-1859ded2923e"],"RejectedE>
+=== KOBO -> PROXY ===
+Method: GET
+URL: https://storeapi.kobo.com/v1/products/3aa75a8d-a4d0-4177-aff4-568301f10766/nextread
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjA4NkI4NjkzNUQ>
+Body: b''
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:21 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'k>
+Body: b'{}'
+=== KOBO -> PROXY ===
+Method: GET
+URL: https://storeapi.kobo.com/v1/products/72d03e91-3f1e-46dd-91d3-83d97f5691a0/nextread
+Headers: {'Accept-Encoding': 'gzip', 'Accept': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjA4NkI4NjkzNUQ>
+Body: b''
+=== UPSTREAM -> KOBO ===
+Status: 200
+Headers: {'Date': 'Wed, 30 Dec 2026 23:05:22 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'k>
+Body: b'{"72d03e91-3f1e-46dd-91d3-83d97f5691a0":[{"Contributors":"L. Frank Baum","WorkId":"019766c2-fbae-4e5a-94fa-aa0326e7d088","Serie>
+
