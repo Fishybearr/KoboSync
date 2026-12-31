@@ -26,7 +26,7 @@ def rewrite_urls(text: str) -> str:
 #Currently sends back a captured sample response from kobo server for adding a book to the library
 @app.route("/v1/library/sync",methods=["GET"])
 def test_reply():
-    with open("AddTestBookToLib.json") as jf:
+    with open("AddDorianTest.json") as jf:
         data = json.load(jf)
 
     incoming_token = request.headers.get("X-Kobo-Synctoken")
@@ -48,9 +48,9 @@ def test_reply():
     return Response(payload,status=200,headers=headers)
 
 #TEST ROUTE FOR FETCHING METADATA OF TEST BOOK
-@app.route("/v1/library/cf47be19-efc2-42a4-8e4b-6489319797a6/metadata",methods=["GET"])
+@app.route("/v1/library/793b8b1a-a7ed-430e-8647-b231db43943e/metadata",methods=["GET"])
 def test_metadata_reply():
-    with open("testbookmetadata.json") as jf:
+    with open("AddDorianMetadata.json") as jf:
         data = json.load(jf)
 
     incoming_token = request.headers.get("X-Kobo-Synctoken")
