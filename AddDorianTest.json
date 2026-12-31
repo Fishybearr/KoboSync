@@ -1,0 +1,129 @@
+[
+  {
+    "NewEntitlement": {
+      "BookEntitlement": {
+        "ActivePeriod": {
+          "From": "2026-12-31T17:51:27.0000000Z"
+        },
+        "IsRemoved": false,
+        "Status": "Active",
+        "Accessibility": "Full",
+        "CrossRevisionId": "059c742b-7d11-35bf-aa39-9ee8cf5ddd29",
+        "RevisionId": "5bd62e64-0b8b-47f5-906b-1c3fcd0ddd16",
+        "IsHiddenFromArchive": false,
+        "Id": "793b8b1a-a7ed-430e-8647-b231db43943e",
+        "Created": "2026-12-31T17:51:27.0000000Z",
+        "LastModified": "2026-12-31T17:51:27.0000000Z",
+        "IsLocked": false,
+        "OriginCategory": "Free"
+      },
+      "ReadingState": {
+        "EntitlementId": "793b8b1a-a7ed-430e-8647-b231db43943e",
+        "Created": "2026-12-31T17:51:27.0000000Z",
+        "LastModified": "2026-12-31T17:51:27.0000000Z",
+        "StatusInfo": {
+          "LastModified": "2026-12-31T17:51:27.0000000Z",
+          "Status": "ReadyToRead",
+          "TimesStartedReading": 0
+        },
+        "Statistics": {
+          "LastModified": "2026-12-31T17:51:27.0000000Z"
+        },
+        "CurrentBookmark": {
+          "LastModified": "2026-12-31T17:51:27.0000000Z"
+        },
+        "PriorityTimestamp": "2026-12-31T17:51:27.0000000Z"
+      },
+      "BookMetadata": {
+        "CrossRevisionId": "059c742b-7d11-35bf-aa39-9ee8cf5ddd29",
+        "RevisionId": "5bd62e64-0b8b-47f5-906b-1c3fcd0ddd16",
+        "Publisher": {
+          "Name": "Virtual University Press",
+          "Imprint": ""
+        },
+        "PublicationDate": "2020-11-01T00:00:00.0000000Z",
+        "Language": "en",
+        "Isbn": "9781643990422",
+        "Subtitle": "Classic Edition",
+        "Genre": "00000000-0000-0000-0000-000000000001",
+        "Slug": "the-picture-of-dorian-gray-438",
+        "CoverImageId": "5e44e761-2e92-4fb4-8c80-47d169d0f26a",
+        "CoverImageUrl": "//cdn.kobo.com/book-images/5e44e761-2e92-4fb4-8c80-47d169d0f26a/0/0/False/the-picture-of-dorian-gray-438.jpg",
+        "ApplicableSubscriptions": [
+          "be9e9ac0-5823-4047-8281-069986c626b9",
+          "416bfce4-e4ae-4730-8314-5857dece58a6"
+        ],
+        "IsSocialEnabled": true,
+        "WorkId": "00f0016d-88f3-3c82-9bad-1e09aa8bf311",
+        "ExternalIds": [],
+        "IsPreOrder": false,
+        "ContributorRoles": [
+          {
+            "Name": "Oscar Wilde"
+          }
+        ],
+        "IsInternetArchive": false,
+        "IsAnnotationExportEnabled": false,
+        "IsAISummaryEnabled": true,
+        "AccessibilityDetails": {
+          "IsFixedLayout": false,
+          "IsTextToSpeechAllowed": false,
+          "PrimaryContentType": "",
+          "ContentTypes": [],
+          "EPubAccessibilities": [],
+          "HazardWarningTypes": [],
+          "IsAccessible": false
+        },
+        "EntitlementId": "793b8b1a-a7ed-430e-8647-b231db43943e",
+        "Title": "The Picture of Dorian Gray",
+        "Description": "Test Description",
+        "Categories": [
+          "00000000-0000-0000-0000-000000000001",
+          "180861c2-21ea-4793-952b-ecd39613adfe",
+          "4f51fbee-b709-41fe-8c3d-91b8ab6edead",
+          "7424ad7c-bdfb-463a-b3f8-394ac0c30365",
+          "a2fee447-f909-40e0-9bc1-5d9e23c2ba25"
+        ],
+        "DownloadUrls": [
+          {
+            "DrmType": "KDRM",
+            "Format": "KEPUB",
+            "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiQ2xpZW50QVBJRG93bmxvYWRUb2tlbiJ9.7oonSyOwAETUXPMl5gXLSQ.env8-iUOiFvnp6E9Y1G_FDMQfujD-v4WroCoVpSX3rl84lCIJLzofhrkEbYP0bCOhrFfPC2I4ijhuitHneUqBfEstqsd_r6oBFyQ1_ib-fVkHzN3ZGPnS6w8ZQ06wlAh-wYndRbDPQq1FU1F4SHu1syT3NZuCnhJYintfaLF9qSI6Sfc_1samu-cnXtTYbzpfm390uoopNb6DE0zaKar7St8nTdX5IiXWENHb2dLkaJE6f8vIi_kH--80aBq-Lc6CQ44ldE7yoLj36iWe0CrQOfeo0bkAymMPuEL2k-Ux4LYCrMUcApUAMHzKgqYHh7XIN53Qdvi_3UMBkltajoHeCmTnHzaT7pL_tgWqhVA4-g6exXriZcpja774XXX7Lnp58S00E7NFKSCUklkDqoMy2zyPIlvDsHnwbz46FfMrbhwBU489ojeP2r39YWjCkm0EuPgbQusnq-PQcSXi-VouwsgGR7Jn_284azC-X7nowsOFyX6ZdUvJlmw1SlI75Qcn5oLnBsrLfZBtL4UC-mymI5zoqZZjL2Ryl62E2mFF6F65QBbICtt46AaS5u6YpwCYhSn7OiDX16cW6vc6NhWnATvRgqQOHd6691IrPucMpWd1JRDWyxH30QqA2MCeYG28ahtSk2Ux-dXY9pLaPBgukuIc3vCKj1ifKchDLnR1DkQGYhFJnBGyUDlT2SW_KaNxpBx1JpO5I6jgjzQoHOnt5UrcyxsYjLDvFtt1F6M2nF0Se-YrgWxZrgunnIViAo8z6MRwN-VGTHBIeWoPQ4Qmtr9tUIEDO0Pqsa8arMjiFun2ieeNdyWpCh1n_4qjKtY",
+            "Platform": "Android",
+            "Size": 1754111
+          },
+          {
+            "DrmType": "None",
+            "Format": "EPUB_TABLEOFCONTENTS",
+            "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiQ2xpZW50QVBJRG93bmxvYWRUb2tlbiJ9.d1gS9hjo6OyP03v2NsoESA.W66tonX5_RAfPdYXDf0iwRP3SyKzciQyhSV3DFMR0zvg-KnLjnqqS7QF3QRWf9_x16jUqh1i3mba5x8iHmT46BAWeHgw5LxVJDr4tZyM90Rj9wTOBO39oclXKfrNJI7q9hXOOOSnlB4ASuAW4moMhwBJp5DwiMvXop1qPm4weIStFvUSc3EEMWlT4BmbNQgyaDpftgtuuX-dwgw9uD1ojiXwgROnKf3JQHy-8tUobL6naYnglm9zMHM6ziaaZRW4TUT1BtP62yt7cZD0o7lcXqvCPhgs8tTQHSHiyreJeXb1N5l2RLN7AU4JeoXlI9k9JZBJYff7dwLG7F6WWpI8xEUR_SdEeoL34IsItShJcNSTifVDWS9sAR-Wr8WhPJ72c7B3f4pj5l9Hn90J5xItDI0pad0ditWtepOxnhOSVfCHISfB_tKqDc6nvh1z9eAt9i4eqMG2nYOaR4F_UpRezxYOicOnfNS_kUiKdLd-qMZG2h0nRO43hnvDOPU0igObl9kTuAWaQDVsPNUNpjB_C6hGNAMlSWVtbD8OWU2JeLPZMHykY2hdjJqQcDWFzXFLdkQM8b3hJDKbBXE1mLP8MhPF-y31s1lkDCZaL4_mWah2t0X5JG0fPMfsxD_6BAQSqBw4WmekEFXWDRLM2ngYlpF19GW9JMqomw5dxEIKQrD1VkH93lZzvwW8MI4THjWPONxvZvfbEyXEF8AfNhIgiFwSXcGoJzWLnZN436H42nhHyPnuHJQaPHP8It2n1zg-bWU23tBk9BFUk3BVWCn3VPTtDaIAxRQ60gTxpwBk7dWu8pEKvXyjB6rLg1JJtIsF",
+            "Platform": "Generic",
+            "Size": 1305
+          },
+          {
+            "DrmType": "None",
+            "Format": "EPUB_SAMPLE",
+            "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiUHJldmlld0Rvd25sb2FkVG9rZW4ifQ.mG8fiVXLrxrFNddOQ8AdGg.AP2C7BolB8lY8KWHWY5_CQcB-E7lybCn-MWq_Jndl0w8W2SyX4jJ54f3_85r054lLNH_Zni38gweAms7fLYty8M7JdBco2Y4jfsVOWcRz0udgIDVEC6DLSFyIcM08c4UJTsCugCtoyAe-6X9_pCIpyxn5_iJnGVXOqU0okCKM36oqG1k0qyihz3WoNccT2qNs3FbxFirMOkPDISoibWVT8MPoVdTPY3KNC56UbXKowXRf1Qbno8tCvHyybIB5GGb-8By28ClAoRTHxCPxi7GBSd1qfvjYmnkmHHF_Gl4eKbOb5ZNnYZOyT4UU6ES-rJA00f7tCSb-BCeyIf7Awtd398iUfNocGpk4Jj9Odt8OlvVgz-8Y51eXn6-pUkhPqpZ2JSE64CmcX1qp5365vGOfkNEatpqWcUVtiSqdlKs3w0rfe4hXNKErfRfsYMLLLmJTDK96Jl_iFlJFj_EpYYmev7w-FFwii8TQ6V-4shR8htub_RBeixLdYQ8q522Uk9Dcph66meq5eRfmDwjgAIe7fXBx2X__7YfGpVMonnaMB-nwxFKhFjjZvi2jRKOsCHI96QkbmquOw6Rq_trNxwHtbTkEjnPOFhgYIxIVmtrhl6Qih0RLKerdP97s9kLb66e0EaXbFSWP6lCQvEwwQoRnARcBGkmvUd-pijxPCApDUK_TqvHpVw-tH3BLIML6Hy3iO24nQu0QDBsBr3Ll4XfCl5V6d8MdCn-cvKfr6kUQgspnJpVqh-Oy3j6TIYzzxTvBsI8mPnnootRwCZRnORswA",
+            "Platform": "Android",
+            "Size": 652393
+          }
+        ],
+        "Contributors": [
+          "Oscar Wilde"
+        ],
+        "Series": {
+          "Id": "bb010ed7-4811-5398-b8d3-0798aded1021",
+          "Name": "Virtual University Classics"
+        },
+        "CurrentDisplayPrice": {
+          "TotalAmount": 0,
+          "CurrencyCode": "USD"
+        },
+        "CurrentLoveDisplayPrice": {
+          "TotalAmount": 0
+        },
+        "IsEligibleForKoboLove": false,
+        "PhoneticPronunciations": {}
+      }
+    }
+  }
+]

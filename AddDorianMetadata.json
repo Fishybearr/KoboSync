@@ -1,0 +1,141 @@
+[
+  {
+    "CrossRevisionId": "059c742b-7d11-35bf-aa39-9ee8cf5ddd29",
+    "RevisionId": "5bd62e64-0b8b-47f5-906b-1c3fcd0ddd16",
+    "Publisher": {
+      "Name": "Virtual University Press",
+      "Imprint": ""
+    },
+    "PublicationDate": "2020-11-01T00:00:00.0000000Z",
+    "Language": "en",
+    "Isbn": "9781643990422",
+    "Subtitle": "Classic Edition",
+    "Genre": "00000000-0000-0000-0000-000000000001",
+    "Slug": "the-picture-of-dorian-gray-438",
+    "CoverImageId": "5e44e761-2e92-4fb4-8c80-47d169d0f26a",
+    "CoverImageUrl": "//cdn.kobo.com/book-images/5e44e761-2e92-4fb4-8c80-47d169d0f26a/0/0/False/the-picture-of-dorian-gray-438.jpg",
+    "ApplicableSubscriptions": [
+      "be9e9ac0-5823-4047-8281-069986c626b9",
+      "416bfce4-e4ae-4730-8314-5857dece58a6"
+    ],
+    "IsSocialEnabled": true,
+    "WorkId": "00f0016d-88f3-3c82-9bad-1e09aa8bf311",
+    "ExternalIds": [],
+    "IsPreOrder": false,
+    "ContributorRoles": [
+      {
+        "Name": "Oscar Wilde"
+      }
+    ],
+    "IsInternetArchive": false,
+    "IsAnnotationExportEnabled": false,
+    "IsAISummaryEnabled": true,
+    "AccessibilityDetails": {
+      "IsFixedLayout": false,
+      "IsTextToSpeechAllowed": false,
+      "PrimaryContentType": "",
+      "ContentTypes": [],
+      "EPubAccessibilities": [],
+      "HazardWarningTypes": [],
+      "IsAccessible": false
+    },
+    "EntitlementId": "793b8b1a-a7ed-430e-8647-b231db43943e",
+    "Title": "The Picture of Dorian Gray",
+    "Description": "test description",
+    "Categories": [
+      "00000000-0000-0000-0000-000000000001",
+      "180861c2-21ea-4793-952b-ecd39613adfe",
+      "4f51fbee-b709-41fe-8c3d-91b8ab6edead",
+      "7424ad7c-bdfb-463a-b3f8-394ac0c30365",
+      "a2fee447-f909-40e0-9bc1-5d9e23c2ba25"
+    ],
+    "DownloadUrls": [
+      {
+        "DrmType": "AdobeDrm",
+        "Format": "EPUB",
+        "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiQ2xpZW50QVBJRG93bmxvYWRUb2tlbiJ9._t9GSyoASt-wKvx15jv9rA.knzuyna-1bgpTIzE3bjAKDCdX5RG4kSbnVdC-GuHUDb5RITnIzIeg-UgDgP12_f9K_BFZLnyIQ4IfPciKt_jz8PLBpSePcD3v28nmZQAK-zx1H55MB0ajeOz0O2ScoOYWYsnOw4SFgtFofAQ5Vff_uCG75cvHuVj8D9tTbLioGuRQdYtbiX8gh2TtJAzahibI7CmtN6eE5jW99cWK3pkBh1BKeqTMm_zHBaUsArJnDG1RfYXZ0wIW9Q2J617L2lFcVewmiYMP-4-JlA0bAeEISYJulHDcGFxnf6PIKz-1Ej4W9IsWax5KgceP28NTAa8Wwd27KXKDdvN79-Le7MT4Pgi2-R5qoTq1_60QbPQ0kTZ3e65p_kxiZZJ0ZIteFtSNsFq4Wn-rvLqzJvVYqaxUfAVze3tiuBgSW_wWdNW5du5vLGcPjwS4kGR3beUiw8gG8kAsJJ6KgpCIt2WI-gPS7EeoqMvhqguUECO5ETzSOhG37ZXvYqq3k8id2ebR7Cdo8989Hg4OY_D_vex4tyo4Etya2ZlLt_97baFPSklaB6yfOYtazBFoVgf7B-q8aI6gfrSSp9zCiHn_gvJN7SXta2jTB2etui8QBE_2SENWd1iGUfPT24dhzQbJaBo5xrvYdIBqJDRVuWRAt-kySNb3_4NiEkEZda8DZLFeKG-fwLyl13L0dix83Ns8WAS1W8L-Vc1pJ88V3HKYF1w17wJUZ-sNxv2YREnb1pjPMsPNvUOgDAAOhWXfZIMNbM0ZkEEkUVbhXWF8uJWIBl2LOBkoSuAvBbnenoin3lqO56lT02q_rPTrIXmmIkom8P8y0QU",
+        "Platform": "Desktop",
+        "Size": 1151215
+      },
+      {
+        "DrmType": "KDRM",
+        "Format": "KEPUB",
+        "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiQ2xpZW50QVBJRG93bmxvYWRUb2tlbiJ9.eo04xN62RcaLCrFfgmlicg.FTD9UW4mrcrbHPpk4S0-JUiirahdbuDew1DK6prT2lZ479yVlOI7TdGoKZzBEtZdZKorhDCnEwNAQjOAYQ5nr7MKuXqrcZlTaNhr2f--_-Xf5aCVXD6d5UV-G_1sToccWuS_UO9XfZVgqpU9Kqul9-XtVRojoFoCms3inFvCfulXlIzfLIfNf66OlgfvdV_dbjyOQun6aS-TjaH34fciId4G3vHgEsi0T0M6xOMCzmSfEmbQO0lLJUBwjO-ZKTdHzC4FgpEZX4eoXXKTlEXvEqGvfsv9EJNzOtWrMXiKt3QBS4Y8jdjfikhyN4NR7Ryd5rqO3lBKA1SRxXIZ34cVCRJ8SxUC5oBtldjpgoW4uH8NMkLQ7LLJxbg-Dql4ATj3ijaCyysuyggOBzhMko9R3GTq3fNECyFdGMFqmFfu7gzjmKgJU_9ZHJPCt-CjQHQE2TqjJ2BKu5iZRDaWvGo1nkSi9T4NO39c3edr8-VXsyL05rrWrvsObszH2ldsQ26qdCOPUpXYyvq3ixKWQn53r_Tvwl-YAelRlRpYKhTVNa60pyoZlx5s6bz7s3z1ijZb8bxIutxol2CjYu64sAnA1aFw9uoCBLdLdEb73WDZJ4lffZDhRGF4n3HVzY27VOPcCstlXcq1hS7K1-V0iTk-XpqmTHNvldBTwUX_fDcWwaCbjQdTd5Z47wxoI18xK4TY4CiEQkwx3b81t60haohVWdn5ygjiD_8w3r8g4SbvQFucBUhN62UnSB6w5JrAINGWiboPw0E51Sugz6TQ9al1JbsYE6w2qeX3O2LM1nYuQFVpk5zzhgjZIcbug-QnDc1Z",
+        "Platform": "IPhone",
+        "Size": 1754475
+      },
+      {
+        "DrmType": "KDRM",
+        "Format": "KEPUB",
+        "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiQ2xpZW50QVBJRG93bmxvYWRUb2tlbiJ9.k0gJoiIg7x9vLCs1IXqEGQ.pFXD8mRNxtCO9mY_B4IVso-ehuUUycGF_daa0cNxZ3zoiWpqwavxkWZlJKy1lLB1ScI2SLs8lqJavdL-YyOW-RJxwLeIxQZkkunrV94CkL8X4lsW7PulAfNMuwpOcnRNmAfauOUcMKt1Qs4nUVgq4d3JYGeaRRHHDsWDxZr8nZdg7EkQh3_z5mM_U5mQy3VpkkE7h02DD-5gqwPKR8cgeRLy7ANVhZsJ-nz9YeFFtIyck71J_rN71e0CB4mX2vFHB_84Dj4FgJDMthgiUZ-JTKlKjz2ROX6oBf_WnhtQO4adrNqE5eqkoHHX4jPKRyzoYy_HwyzEtvZWaoUA_8hXfynifkBQ0TZa0YwsDROInejgMx5q9lYcJ7rpOTjZ7P9CzmJ7yJ_yPhnLgCziqTZVs2sqcG1DrG9KlAuNXJt-IvWVuz1BMo7ZaD0C0XjYENqvK7EA3VbZ3CigtaG1MfqPniLjv9Lh4XlxT4sjdM5Hk7TrnHg-D8pZmDzeSL2zhHFwch3D4cW-U9gAdr_bsfTY8L4QsPN4YPvcspDTgOdmSbAKiWy1fVWbNxzpI4tlq6b4T6Z_28oLXQDUQi6IleWlhCOnypYC2ahBXtrxPXxuW5nE4Z7HUr9lEVYDDrhjIrVwrjSArZfnKi_yW34sg_VLc-LDSLDcJ5nfDnAHVICr-vhxxFnv3oEwmIqQrhO8733c0nUvlsOLbeK0FaVYTTxx6e58gl7oRz3bSR6s-u2yq9_lh_AzboxSgethHdWcCU4_WbulTfTLmu-lXB-SJbpJ2m6Cx3thkWk2zm0Kh0Bpoo1nwXphVIDwQTFZAZhNUqka",
+        "Platform": "Android",
+        "Size": 1754111
+      },
+      {
+        "DrmType": "None",
+        "Format": "EPUB_TABLEOFCONTENTS",
+        "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiQ2xpZW50QVBJRG93bmxvYWRUb2tlbiJ9.gt2MtYj-HZ66wzLedV4WSQ.YngMqAgY8Cu1EzB9jtumDzrLDTt1Ko4weGWejFPwly-Y2HmVSbazX9QSE6-EENrLdevO4zR1Dn5W0iHosok8eqJR2-syBVgkhaN4He5j-fXMVfsAZ-FTAsO0_g_006IPcSfW4Ls3bQt0q4BdiH1GGTpCpy_WcsaBPZivDCfQjf-naRhwrPn9wy2BnicIdIDE50IZxp-9ELA-IwES2_pexiWF9X7yFhRo3sQx7b17CEDmkUl4wH2_lY-NsxybZ3adQ5Ap4YJGQeth0bt4h1_FYBYkp7MubzkcQpRUTjmxb7ehqe0HyHBhhkEp4LkKsIjjF8bWjwFj7ZygIBXuqcMyDUfRybd6Zq0mJ2BWzWFUq--oWl6ivdbnsRkWPjCHk-MFMwWyaoAfgI4IlKSXgHUKBWdpxPBuKgC9zVcwXCfhBRCclEstDDVB64ZEbySb4nDkBdZmO6dHVYRPl5FjNP1VdQY80f6QhbrjGePj4X_mFs9Qjy8f3vqcnBKH7YDeWJa04jYUn3HSc49LH4PaT7PC_bf9PU_Y3BAgkYv3uBI2f_KPYXAg7_r1mNkDH6xBhMXVp-tqqB4sx-DKzHISss5L42-3_Z63O57RpyVfYErRmFSss4AXJXrp6txujcyOuYWzcbpgfkoCIX1ntdH-e4sj2HbQyUhm5RSumlXnH2SBnsFKsCPtgbWtgzRNPru0F7jt2al59Rk1Jm8LhYjAvrfx1abucWV9rP4qkGBNys7Dt9jFQjnzdUadDp3Uw8eKymNk4zBrpwd1luZouNDiUb0nDBNydOeybd9-HJMIgLC2FREZ1tbUPnt7gi97waUdhLU_",
+        "Platform": "Generic",
+        "Size": 1305
+      },
+      {
+        "DrmType": "JpubDRM",
+        "Format": "JPUB",
+        "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiQ2xpZW50QVBJRG93bmxvYWRUb2tlbiJ9.h2y15ozYWSfFiwySonqw3Q.-OzebPDoD5gBDnWHh0A5l1m-I--CUtuzqutzKKCVoerZ2QXZfJPCdX7rYd2-NL3VTNfBATs6NceCJvEuPgu2dCO69fiX5x4HvXOmxt0ewysImu3XHqmlsDEOo6lLW7eM6MTwKJ0C_MfZgjDb-A6nyhck4U3IUy9tnu4gtvRYGR4uORbcZ4bWr8QPtgTe9HF7H_PYw7x9cwmJZTHaU5-ZkwK8UbeSJFuFWZtpz-RVhpEmFi5c2aB2ck1pMSHcbU2fvIpZ_2V4NGMRgbkSyNIBpLKpQyYlkHi6oWMOa4Mp4GBrxTAJUgKG_jC0s9qp5RhCQ3Ojyu3rxhXDN8UHIZ0DbEY9uCnkJiVac05hrFWvmSuNgYDKVbbabz91wJglP0wxLTE_jJdPfAN6YFBoCKPhOPD2deqdepaU6TQxqN8r6aB7cicm7JHUcDF7RXBH4Cek1rIizf3zDEyQG-qkO3_clnq2Or4u5bcIylUiORUsy--0xfyHOuiUqxFiqVNUGJNqJzYp3ipCCEfYE6rEZpwLBnvamDKZbMsOyn4eqm39IXSagrfXoz6c_2lSdOtt3OVsQ7YIi9PJWQFVhbrMktKt0KPWDderaUClymkarsY9Kr1KdalpsYndGFWAAZJctDuLIIlSdHzLQifEceO10dhxb2hyIVV-I7qoudPZrK1WCDfwfw_PEobvUsH29OjvpwSzm2nKUKPpcDmfKqNoIjYuf6Q0Rh3S6znhHnGtfP7TXuQ0XKT1MibkJOv7n2S-ax0My7txUzn2sTvwULK9XGP_H2Ee8YJ75GdHZFol5u_TSoDXjpdTFpTXoecHK6YHIpVv",
+        "Platform": "Html5",
+        "Size": 5592816
+      },
+      {
+        "DrmType": "KDRM",
+        "Format": "KEPUB",
+        "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiQ2xpZW50QVBJRG93bmxvYWRUb2tlbiJ9.ERrFRnWyfXKsX90HOlYxYw.h07uycJ-3lZbV8kHKzV7XfI9PWM77vFos1ne-9BXaFOKoeemoB7wSGmcQ7bcmVzLDYzqA1ix3NRBlDO6vXmFCmZxrrz62uL0979wjyBYdVjNajOJk3pSDSlkui6sh_wdWvbYsvCfg1jbF-LVpWYvKOEgYKjZGAcO1tab40ho07eS-ZbFd7j25lVrfN2u56tu-wACzUiChiRFkJFIiOtu_AIryOo-M1fEh4xPf_YM0E6OpWOX_illSn24NwDlUE-ppHkWxAtCTgAp7FtJ1Q5JGwEWhy5CI77RblW0Me2mIUfI9hlGnGYtUSLZ1YUs9dsz6gR8NmXk8leY0cWjcdLNkN9PsMAL8AKWs15gDNtoHxD1SkwqzQmPCgcYSCzWbph955vX_5nycQDIJApijNXsTfCipVMO_R7QxCfOuyXSYMqrn8_EI7LQcc9H6IJ-65QRsquZEYgjCfHGvlsDq03_x_m6-KH8gRCaElobPHxgXodCLiyqgNZ8ePdVW5SHB86YsAgnEl56hNbEy0nHg_ulUMVWzTXEUBoIzYfusUay1qSU6Et7kZ-NGVnfa63xD4aKsVdIu6U6vnc1bGbVFp0txHMJKjqd8MY5aDYuGo_grqzCHxnaSezjJlQvrHp7O7zuNwho7LX9cpGAwzIaBFjh3FDpic_RYfibX864YtRjwngZRvVgAze6qZQC4_bpJlz8JUnOgyhh0bfhmSfftsU73B4SSPofBU7IapzUttIsGKnEAbP_STYb75I3Cl70Dza2FSlZg0lplibIb5A23GkyrC9_lqoo60L9NofqJabp8RpMQj-XB_PYmbkUjL5EN5Q2",
+        "Platform": "IPadV1",
+        "Size": 1754541
+      },
+      {
+        "DrmType": "None",
+        "Format": "EPUB_SAMPLE",
+        "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiUHJldmlld0Rvd25sb2FkVG9rZW4ifQ.1HjW2VduXxdIHZ_zh8oOMg.rAcUc-azJoW_WAP2QdwsyyCnSA5UixpYGIV-wRcdLY-z3GqD3QE-CUe4dgToc3zs3RwtvfvE_QAws_Bw2RWEodmR4Vb0wARKf6shsB4dFjD2ZTM1h2WedjZdKZdxlOfQDz6UBlnrMKamy2g4tmwhGKeRcA5lIUI9-IfqpcYl5xmZhFW0u6BlcwBc51ZVOs7Eh-tYnHR9E64CglHKRF9aCA14yUOIn2mcSP0jBxecNqJdpNStbCTV-soQPyj_rQ-ZPIB1dCz2mbIwY1Sreo9jW2MaBfj6wxoIkRLn_IoA-vT03jNMRXPa9FpfIZcT0Z6PIMmHAMmaxjM7Nd_JiTpMdWQOueKG9iwuHTncMLrDVPhcPEPX8kb3gvmtrP156rjgC7QN2Jy7SaSAeYn9cfmdbsb1ZXy2GoQzkG2j4EZ000-Bo-dRslxyRSCji84NagGLBa-MlKEMlE5rmbEjuHoG3NCU4QYHfrlxdsVJifitReqKjiTPjgDNYHU3PAu0bLIBdWr91XL-N9Ip6FJI3TfOX0-lmrCm3dDQdO-gKrRiTJZgs5FJMjwJ8UsIQtvlQBFyxkLojSCpY1y06qqMwuG8sCBJf95PkFMzzaOEqnQ4jD36nqH3TZrU_hTNyGVEllG5TrSPgZlmUL5AUPxcPk3Cv-Wt3fko2DiNesgsz6AxNvO_fbC4ZFO9Y_RXQW_gp8Sv_UbyFpSmHsh5tuWj-5Tk6Dg__oopnnvcv6Cx02PA-Ylmm_oan1Sn5ij_vxOi-yWJHmC5jljsVW1YPk2i_9P_lA",
+        "Platform": "Android",
+        "Size": 652393
+      },
+      {
+        "DrmType": "None",
+        "Format": "EPUB_SAMPLE",
+        "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiUHJldmlld0Rvd25sb2FkVG9rZW4ifQ.UYDTSQlj0JAELkBzPRPJBA.xiX5YCzTltuZDwJHHai7wHs9MEybp7wheCrATgxVwdnMcttLi-VKXv1fKVviZq6dLPF8JWYhkroMGXYNOtWDUmNJRGv569yhZcOT0BsoG5PEogzJtpDUsmlbSTcqt5VcoLTjf8_xufaStI7PBaycc5cUhGxXspsLRh3oD8DwmbHZooEHCy3QBLlPsBOamslYW0IdlsmAVIyiPeEo6f2To0QFytEeEWzcse_RHLcsqMiql67SPYEDz0F0D7VfFBlcqPrrJeNfN6eKBOjr5IcLAEGhAVdyKCEzTIA5pbXHOqzPCCE73NgrxDqDIdQiyuL7vmhm1rdH3xfjnpWYrEzGc2emBHKVQhYV7uXhG7XLrge8jmei7Ksis3i2oECyiDam_MIQQYzV-p29Y-SZB-h7pFSbw8-mfVHFIpd17G-yCiI0vvFn9Y7v3-M3AuVO3E2X5qKczxqMRaXx3G5qhXFGXDzT5a6loENSqtFCSSmqooQK15w7xgedyRL3omP5TWSrTFcK6z8wm5JTA4GvYyi7JLX5fLow2uQCZ2jrJWdIi0irzrFCo-Sfod71Y9l9ulj62sB4zZkfpOtHXU3i6Q5PQvkznhqaM7O78WqbPiyisp2diQ1k1Hc8QS_QMwsT8_eC3uEguynLjukvVEvwadW_hMip5yiBNZhopB9rJ1YmwQZe5vfuhR1vhC6qL9NfTj6k3GGl7zlimB-D4V8zDyJvfkpeW6WPMBg705W6M9Lbe0iLYq2TEn26tin74NdUHG8T_D-lkkEqJ_916I3QDuTWDQ",
+        "Platform": "IPadV1",
+        "Size": 652823
+      },
+      {
+        "DrmType": "None",
+        "Format": "EPUB_SAMPLE",
+        "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiUHJldmlld0Rvd25sb2FkVG9rZW4ifQ.bWQJQ1ENxrEpuzQzCqgUQQ.fw01y_HTj1GCii60Kig793eNaxakuhfcIhuJt-4s7H5n1MbjzC42JY5RoQSnwAsSUu-bUBmqZVwAP_cbxwe4Slyac5_-SfbWByVNfDBb-s9rboLxqNHzST7IGIB-TSaH3CIHH2KlRnGJxZSpZhTClATkG3z3eCX9LM1qprtrh-RHC6UqVOnBgyFM9xPh5K4I5-7pvzPkkfMJQqgLFnHqwVcTkx5S8A8xiaK_7lmf0lhBAyQIXyxe__HOuAxHsFHuhOCazM55Pjgo82qcsz4suP792NSseqWlRSAjLfac9xYSrP1rPRdRdH8EevjcZaQ9t6dgQyBfjORh7FnI0YLwiRHAiS-9TzPqrHqnhHrnaTtplHQ8DlHcmc0AoeyP-7P6AGWDFCrubuj_8vHIOXucVaWEwCMJvocnHhOmPw5n6TZWrRhGRqcRwYEmkIaq2620nMeiImGrDwqKGNft4d5x43-NMM5vNJP3G4V0rTaWkOTFgr3Fj5v32YlIVu_sBH_j1ocO_9oV6R1-2io1iMrqhHO3nZcnrY_uTSTLGtnTes96jtxR6oKDXqyonazXRbSsDexh4eG3oaC_SJmKlwkXCqVCzacXXI5xskKi7Q_VbVSHjIURwCuvuuhOx9ETFV7gpU483Gicw5zezk2CzukW-BXxc8FN59EKPDXHJ9qI7ZsyxPOMes0_aJGPHtKsf0-X5_7sqIpJhzLLSoOZctI0qr0h4kY-B0kCgFFxPg2alNz2DfHCWRrYBNYwvvM2vbJpX3B9uXQOmmTXxr8twoVNeg",
+        "Platform": "IPhone",
+        "Size": 652757
+      },
+      {
+        "DrmType": "None",
+        "Format": "JPUB_SAMPLE",
+        "Url": "https://storedownloads.kobo.com/download?downloadToken=eyJ0eXAiOjIsInZlciI6IjEiLCJwdHlwIjoiUHJldmlld0Rvd25sb2FkVG9rZW4ifQ.BHR1c4uOo1cnR_waibgCXQ.c7yCjayMZSfugtuEdu440ufaGEAZyiLLk5PBh3X-3qluWdaoMfvDDvGdNqMXwlfGwB3K_yf6s2fowEXVV8z3JDbazcUnDq-1Y84K4FgIDxfn-SlfA_35wp5J234IOvh6Wfl_UZ7bHuxEJLNFKmonNUtFiYKPPSnfboQwD8GGmgqI2jTnS2LoYPlbCa2vlWCkQL2eLQSNrrwFgkFMAhJF0oiA1IO44hSeeRYIu-ixN0pnzxWrFoLMV4Y3KjvT0nB1f8tPcHtMqMITuW4MXKBdHqwiIf8jAPHZvzw5Pf7zemi-thvvL1B2lxamFyg5sAMRvDGbyxEzSU8rZn0XxEEvGExYcPuu38imx-kh0mnVAR-qex1FVXn9lTw4EuY3Z4GviOOKSzDWcGE4JOal2i3kLEeejbwdL20T7Ed8TE_BU46N4bELT9LsOfvOa9FRfG4UiElwpdePtgRFTpty1J4OOkwPQuyEtQ7IQQxDLJazYcOm1V3YacCGmqNlkXQpWOpiVG3_YwGyT_K1bCDyJjfepZETOaHhMcKN5fcKiT1BwBmzJ_0ldtYCGusqQfZy0hlIAnU9hrs5h75MYNLnMljFBemUiIa3lHTzUoS7bfuhn6k1i8z8MBkHaABhz2SM66z6aOHZv2mDkvutZo8p13vUgxCYUddLUaAX5TnEriFftTrX1WEoDFope5jhlQlZ7PEOf1GjLZ8-El54Lbg50MQDpt5u--uOxC1C8KbuFUX1rjUk2hWGciXzlfMlrMQUVXEFgTz9lo7bdST4g93eMaobzg",
+        "Platform": "Html5",
+        "Size": 2521892
+      }
+    ],
+    "Contributors": [
+      "Oscar Wilde"
+    ],
+    "Series": {
+      "Id": "bb010ed7-4811-5398-b8d3-0798aded1021",
+      "Name": "Virtual University Classics"
+    },
+    "CurrentDisplayPrice": {
+      "TotalAmount": 0,
+      "CurrencyCode": "USD"
+    },
+    "CurrentLoveDisplayPrice": {
+      "TotalAmount": 0
+    },
+    "IsEligibleForKoboLove": false,
+    "PhoneticPronunciations": {}
+  }
+]
